@@ -2,7 +2,6 @@
 
 ## **Diagrama de la espina de pescado.**
 
-![](espina de pescado) 
 
 ## **Declaración de la situación del problema.** 
 
