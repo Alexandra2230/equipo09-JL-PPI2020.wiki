@@ -1,7 +1,7 @@
 # **TRAS BIT** 
 
 ## **Diagrama de la espina de pescado.**
-
+![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/espina%20de%20pescado.png)
 
 ## **Declaración de la situación del problema.** 
 
