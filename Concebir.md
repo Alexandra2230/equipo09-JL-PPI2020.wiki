@@ -2,6 +2,7 @@
 
 ## **Diagrama de la espina de pescado.**
 
+![](espina de pescado) 
 
 ## **Declaración de la situación del problema.** 
 
@@ -21,7 +22,7 @@ Personas interesadas en el sistema.
 Entidades.
 * Ministerio de educación.
 * Ministerio de salud.  
-> 
+
 Nombre.		Alfredo Jiménez
 Función.		Usuario
 Relevancia.		Alta
