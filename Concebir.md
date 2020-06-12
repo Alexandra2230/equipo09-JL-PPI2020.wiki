@@ -1,7 +1,7 @@
 # **TRAS BIT** 
 
 ## **Diagrama de la espina de pescado.**
-
+![](espina de pescado.png)
 
 ## **Declaración de la situación del problema.** 
 
