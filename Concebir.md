@@ -21,6 +21,8 @@ Personas interesadas en el sistema.
 Entidades.
 * Ministerio de educación.
 * Ministerio de salud.  
+![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/interesados.png)
+
 
  
 
