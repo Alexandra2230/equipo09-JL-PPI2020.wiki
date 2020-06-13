@@ -5,6 +5,6 @@ Tras Bit es un proyecto orientado a personas que padecen de Trastorno Bipolar y 
 
  ##  AUTORES 
 
-Alisson Ríos Rivas
-Michel Motato Hernandez
-Alexandra Fernández Zapata 
+* Alisson Ríos Rivas
+* Michel Motato Hernandez
+* Alexandra Fernández Zapata 
