@@ -1,6 +1,6 @@
-#  TRAS BIT
+#  TRAS BIP
 
-Tras Bit es un proyecto orientado a personas que padecen de Trastorno Bipolar y para quienes no lo padecen y les interesa conocer sobre el tema ya que muchas personas se encuentran mal informadas con relación a este.
+Tras BiP es un proyecto orientado a personas que padecen de Trastorno Bipolar y para quienes no lo padecen y les interesa conocer sobre el tema ya que muchas personas se encuentran mal informadas con relación a este.
 
 Con este proyecto se quiere obtener el interés de las personas en aprender a conocer más halla a las que padecen de este trastorno  y no comprenden bien que les sucede o como poder ayudarlos.Suelen pasar por momentos de rechazo por los demás incluso momentos donde estás personas son excluidas por que según los demás son diferentes. 
 
