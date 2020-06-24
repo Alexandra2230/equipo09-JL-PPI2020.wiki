@@ -1,8 +1,7 @@
 # **TRAS BIP** 
 
 ## **Diagrama de la espina de pescado.**
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/espina%20de%20pescado.png)
-
+![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/diagrama%20espina%20de%20pescado.png)
 ## **Declaración de la situación del problema.** 
 
 El trastorno bipolar es el tema más desconocido y mal informado por las personas sin embargo el congreso mundial de Psiquiatría afirma que: “Más de 140 millones de personas padecen de trastorno bipolar en el mundo”. Es un problema físico en el cerebro que provoca altibajos emocionales, que van desde trastornos de depresión hasta episodios maníacos y en ocasiones extremas la muerte.
