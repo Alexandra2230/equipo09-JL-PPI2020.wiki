@@ -17,16 +17,14 @@ Personas interesadas en el sistema:
 * Público.
 * Familias.
 * Doctores.
-Entidades.
+
+Entidades:
 * Ministerio de educación.
 * Ministerio de salud.    
-![]( https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/identificacion%20de%20interesados.png)
 
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/interesados.png)
 
 
  ## **Visión del proyecto**.  
- ![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/vision%20del%20proyecto.png)
 
 
 
