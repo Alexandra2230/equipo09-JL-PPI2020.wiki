@@ -24,6 +24,7 @@ Entidades:
 
 ![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/interesados%20(2).png)
 
+
  ## **Visión del proyecto**.  
 
 ![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/vision%20del%20proyecto%20(2).png)
