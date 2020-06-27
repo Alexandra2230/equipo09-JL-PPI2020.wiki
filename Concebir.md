@@ -22,6 +22,7 @@ Entidades:
 * Ministerio de educación.
 * Ministerio de salud.    
 
+![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/interesados%20(2).png)
 
  ## **Visión del proyecto**.  
 
