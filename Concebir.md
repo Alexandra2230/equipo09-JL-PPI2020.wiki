@@ -38,6 +38,9 @@ Entidades:
 ![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/validaciones.png)
 
 
+![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/IMG-20200728-WA0088.jpg)
+
+
 
 
 
