@@ -27,3 +27,4 @@
 
 ## Mapa de historia de usuario.
 
+![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/2020-08-04%20(2).png)
