@@ -54,4 +54,10 @@
 
 5.COMO usuario QUIERO tener la certeza de que mi información personal es privada.
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/historia5.png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/historia5.png 
+
+## Validaciones.
+
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/2020-08-14%20(2).png) 
+
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/validacion%202.2.jpeg)
