@@ -35,7 +35,10 @@
 
 ## Mapa de historia de usuario.
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/Captura%201.PNG)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/Mapa%20historia%20de%20usuario.png)
+
+## Objetos
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/objetos.PNG)
 
 ## Flujo de tareas.
 1. COMO usuario registrado de Tras Bip QUIERO tener acceso a una información confiable. y fácil de leer PARA tener la confianza de que es verídica y tomarla como referencia para mi problema.
@@ -52,9 +55,9 @@
 
 ![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/historia%203%20y%204.png)
 
-5.COMO usuario QUIERO tener la certeza de que mi información personal es privada.
+5.COMO usuario QUIERO tener la certeza de que mi información personal es privada. 
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/historia5.png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/historia%205.png)
 
 ## Validaciones.
 
