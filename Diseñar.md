@@ -2,28 +2,37 @@
 
 [prototipo](https://marvelapp.com/prototype/8j30591)
 
- ## Historia de usuarios.
-1. Como usuario de aplicación Tras Bip solicito una información de fácil acceso y entendimiento.
+ ## Historia de usuarios Y criterios de aceptación.
 
-2. Como administradores deseamos que nuestros usuarios se sientan cómodos con la información suministrada en nuestra App.
+1.COMO usuario registrado de Tras Bip QUIERO tener acceso a una información confiable. y fácil de leer PARA tener la confianza de que es verídica y tomarla como referencia para mi problema.
+### Criterio de aceptación: 
+* Validar que este elogiado  al aplicativo. 
+* Visualizar la información que proporciona Tras Bip sobre el trastorno bipolar.  
+* Visualizar de donde se trae la información.
+* Como administrador quiero poder  agregar información para que los usuarios lo puedan ver. 
 
-3. Como usuario espero tener absoluto privacidad en todos los campos.
+2. COMO usuario del aplicativo QUIERO  compartir con otros usuarios que tengan también este trastorno o tengan experiencia con el PARA establecer una conversación y sentir como un apoyo.
+### Criterio de aceptación: 
+* Validar que este elogiado  al aplicativo. 
+* Disponibilidad de gigabyte para un mejor acceso al chat.   
 
-4. Como administradores tendremos las validaciones y verificaciones al tanto para los usuarios tengan mejor acceso.
+3.COMO usuario QUIERO poder criticar y calificar el aplicativo PARA dar una sugerencia o una opinión.
+### Criterio de aceptación:  
+* Validar que este elogiado  al aplicativo.
 
-5. Como administradores esperamos cumplir con los requerimientos de los usuarios de lo contrario recibimos sugerencias.
+4. COMO  usuario del aplicativo QUIERO  poder modificar mi perfil  PARA tenerlo a mi gusto.
+### Criterio de aceptación: 
+* Validar que este elogiado  al aplicativo.
+* Poder modificar la foto de perfil.
+* Poder cambiar  el nombre de usuario. 
+* Que la información se guarde.
 
-## Criterios de aceptación. 
+5. COMO usuario QUIERO tener totalmente seguridad de que mi información es privada y modificada solo por mí y que  los  administradores pueden ver también.
+### Criterio de aceptación:
+*  Acepta las condiciones y políticas de seguridad.
+* Validar que este elogiado  al aplicativo.
 
-1. El usuario obtendrá la información requerida.
  
-2. Si el usuario no encuentra la información que desea puede dirigirse a otras plataformas.
-
-3. El usuario recibirá información inmediata a su solicitud de búsqueda.
- 
-4. Tanto el usuario como la aplicación tendrá constantes mejorías tanto en su búsqueda como en su léxico.
-
-5. El usuario encontrara que satisfaga sus dudas.
 
 ## Mapa de historia de usuario.
 
