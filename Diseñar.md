@@ -35,7 +35,7 @@
  
 ## Mapa de historia de usuario.
 
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/2020-08-04%20(2).png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/Captura%201.PNG)
 
 ## Flujo de tareas.
 1. COMO usuario registrado de Tras Bip QUIERO tener acceso a una información confiable. y fácil de leer PARA tener la confianza de que es verídica y tomarla como referencia para mi problema.
