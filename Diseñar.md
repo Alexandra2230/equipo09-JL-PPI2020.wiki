@@ -65,6 +65,6 @@
 
 ![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/validacion%202.2.jpeg)
 
-##  ** Prototipo de alta fidelidad.**
+##  ** Prototipo de alta fidelidad**.
 
 [Prototipo ](https://marvelapp.com/prototype/8j30591)
