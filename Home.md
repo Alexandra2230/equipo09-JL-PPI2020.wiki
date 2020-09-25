@@ -1,4 +1,4 @@
-#  TRAS BIP
+#  TRASBIP
 
 Tras BiP es un proyecto orientado a personas que padecen de Trastorno Bipolar y para quienes no lo padecen y les interesa conocer sobre el tema ya que muchas personas se encuentran mal informadas con relación a este.
 
