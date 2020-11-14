@@ -61,10 +61,9 @@
 
 ## Validaciones.
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/2020-08-14%20(2).png) 
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/cuadrante%202%20valida.png) 
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/validacion%202.2.jpeg)
-
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/validacion%202.2.jpeg)
 ##  **Prototipo de alta fidelidad**.
 
 [Prototipo ](https://marvelapp.com/prototype/8j30591)
