@@ -43,21 +43,21 @@
 ## Flujo de tareas.
 1. COMO usuario registrado de Tras Bip QUIERO tener acceso a una información confiable. y fácil de leer PARA tener la confianza de que es verídica y tomarla como referencia para mi problema.
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/historia1%20(2).png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/historia1%20(2).png)
 
 2.COMO usuario del aplicativo QUIERO  compartir con otros usuarios que tengan también este trastorno o tengan experiencia con el PARA establecer una conversación y sentir como un apoyo.
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/histroia%20(2).png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/histroia%20(2).png)
 
 3.COMO usuario QUIERO poder criticar y calificar el aplicativo PARA dar una sugerencia o una opinión. 
 
 4. COMO  usuario del aplicativo QUIERO  poder modificar mi perfil  PARA tenerlo a mi gusto.
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/historia%203%20y%204.png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/historia%203%20y%204.png)
 
 5.COMO usuario QUIERO tener la certeza de que mi información personal es privada. 
 
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/historia%205.png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/historia%205.png)
 
 ## Validaciones.
 
