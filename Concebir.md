@@ -1,7 +1,7 @@
 # **TRAS BIP** 
 
 ## **Diagrama de la espina de pescado.**
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/diagrama%20espina%20de%20pescado.png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/diagrama%20espina%20de%20pescado.png)
 ## **Declaración de la situación del problema.** 
 
 El trastorno bipolar es el tema más desconocido y mal informado por las personas sin embargo el congreso mundial de Psiquiatría afirma que: “Más de 140 millones de personas padecen de trastorno bipolar en el mundo”. Es un problema físico en el cerebro que provoca altibajos emocionales, que van desde trastornos de depresión hasta episodios maníacos y en ocasiones extremas la muerte.
@@ -22,25 +22,23 @@ Entidades:
 * Ministerio de educación.
 * Ministerio de salud.    
 
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/interesados%20(2).png)
+## ** Interesados**
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/interesados2.png)
 
 
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/interesados2.png)
 
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/interesados%20(2).png)
 
  ## **Visión del proyecto**.  
 
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/vision%20del%20proyecto%20(2).png)
+https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/vision%20del%20proyecto%20(2).png
 
 
 ## **Validaciones de usuarios**.
 
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/validaciones.png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/validaciones.png)
 
-
-![](https://github.com/Alexandra2230/equipo09-JL_PPI2020/blob/master/IMG-20200728-WA0088.jpg)
-
-
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/IMG-20200728-WA0088.jpg)
 
 
 
