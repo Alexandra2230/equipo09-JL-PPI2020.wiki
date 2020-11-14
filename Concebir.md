@@ -22,7 +22,7 @@ Entidades:
 * Ministerio de educación.
 * Ministerio de salud.    
 
-## ** Interesados**
+## **Interesados**
 ![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/interesados2.png)
 
 
@@ -31,7 +31,7 @@ Entidades:
 
  ## **Visión del proyecto**.  
 
-https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/vision%20del%20proyecto%20(2).png
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/vision%20del%20proyecto%20(2).png)
 
 
 ## **Validaciones de usuarios**.
