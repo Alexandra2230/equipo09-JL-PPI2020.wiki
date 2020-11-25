@@ -7,5 +7,5 @@
 
 ## **Servicios Backend (Formato)**
 ![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/servicios.png)
-![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/CHAT.png)
+![](https://github.com/Alexandra2230/equipo09-JL-PPI2020/blob/master/imagenesC1-2/CHAT.PNG)
 
